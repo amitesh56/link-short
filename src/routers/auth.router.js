@@ -2,4 +2,8 @@ const express = require("express")
 
 const router = express.Router();
 
-router.post("/api/signup")
+router.post("/signup",)
+router.post("/login")
+
+
+module.exports=router

@@ -7,7 +7,8 @@ const linkSchema = new mongoose.Schema({
     },
     shortlink : {
         type: String,
-        required : true
+        required : true,
+        unique : true
     },
     owner :{
         type : mongoose.Schema.Types.ObjectId,
