@@ -12,7 +12,7 @@ async function tokenAuth(req,res,next) {
         const decode = jwt.verify(token , process.env.JWT_SECRET)
 
         req.user = {
-            id: decoded.id
+            id: decode.id
         };
         next();
         
@@ -35,3 +35,5 @@ async function tokenAuth(req,res,next) {
         });
     }
 }
+
+module.exports = tokenAuth
