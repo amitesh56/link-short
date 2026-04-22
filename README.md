@@ -30,18 +30,20 @@ Each short link is generated using nanoid (5-character unique ID).
 | POST | /link/create-link | Create a short URL |
 | GET | /link/:shortcode | Redirect to original URL |
 
-##Example
+## Example
 
-###Request
+### Request
 
-```{
+```
+{
   "originalUrl": "https://example.com"
 }
 ```
 
-###Response
+### Response
 
-```{
+```
+{
   "shortUrl": "http://localhost:5000/abc12"
 }
 ```
